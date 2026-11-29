@@ -1,27 +1,23 @@
-# Rolodex Contacts
+# Rolodex Week 3
 
-A C# console application built for my SDC320 Object-Oriented Programming course. The Week 1 version displays sample business, family, and friend contacts.
+Jerald Bradley — SDC320L
 
-## Run the application
-
-Install the .NET 8 SDK, open a terminal in the folder containing `Rolodex.csproj`, and run:
-
-```bash
-dotnet run
-```
-
-Enter `1` to display the three sample contacts or `0` to exit.
+Run with the .NET 8 SDK from this folder using `dotnet run`.
 
 ## Demo
-<img width="465" height="316" alt="Screenshot 2026-11-12 at 10 39 16 AM" src="https://github.com/user-attachments/assets/b7ffc6d5-dd3e-4a39-8063-7ae589e0f4eb" />
 
+- Enter 1 to display six fictional contacts. The first three use full constructors. The next three use shorter constructors, which supply "Not provided" for missing phone and email.
+- Enter 2, then lowercase b to display Bennett and both Brooks contacts.
+- Enter 2, then z to see the no-match message.
+- Enter 0 to exit.
 
-## Object-oriented design
+## Concepts in the code
 
-- **Inheritance:** `BusinessContact`, `FamilyContact`, and `FriendContact` inherit from `Contact`. Each adds its own detail: a company, a family relationship, or how the friend was met.
-- **Composition:** Each `Contact` creates and owns a `ContactDetails` object that stores its phone number and email address.
+- Abstraction — Contact is abstract and declares protected abstract GetAdditionalInformation(). Each derived class implements it. ToString() uses the derived result through the existing ExtraInformation property.
+- Constructors — all contact types provide full and shorter constructors. Contact provides protected constructor overloads. The shorter overload creates ContactDetails with its parameterless constructor. ContactDetails and ContactDirectory demonstrate this(...) constructor chaining.
+- Access specifiers — public read-only properties expose information for display and searching. Protected constructors and formatting members support inheritance. The directory's list and console helper methods are private.
+- Composition — each Contact creates its ContactDetails object.
+- Interface — ContactDirectory implements IContactDirectory.
+- Polymorphism — one display loop handles all three derived types.
 
-## Planned features
-
-- CRUD ops for contacts.
-- Filter contacts by the first letter of their last name.
+The shorter constructors represent contacts whose names and relationship/company are known while phone and email are still unavailable. The original full constructor signatures and Week 2 menu operations remain supported.
