@@ -1,7 +1,7 @@
 /*
  * Name: Jerald Bradley
- * Date: 12/05/2026
- * Assignment: SDC320 Project Week 4
+ * Date: 12/10/2026
+ * Assignment: SDC320 Final Project
  * Purpose: Opens the SQLite directory and runs the contact CRUD console menu.
  */
 
@@ -14,7 +14,7 @@ public class Program
 {
     public static void Main(string[] args)
     {
-        Console.WriteLine("Jerald Bradley | Rolodex | Project Week 4 Database Interactions");
+        Console.WriteLine("Jerald Bradley | Rolodex | Final Project");
         Console.WriteLine("Welcome! Enter a menu number and press Enter.");
         Console.WriteLine("Contacts are saved automatically. Use the displayed ID to view, edit, or delete.");
         try

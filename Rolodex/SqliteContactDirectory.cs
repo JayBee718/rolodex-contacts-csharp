@@ -1,7 +1,7 @@
 /*
  * Name: Jerald Bradley
- * Date: 12/05/2026
- * Assignment: SDC320 Project Week 4
+ * Date: 12/10/2026
+ * Assignment: SDC320 Final Project
  * Purpose: Creates the SQLite contacts table and performs parameterized CRUD operations.
  */
 
